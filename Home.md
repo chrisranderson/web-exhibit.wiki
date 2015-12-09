@@ -29,3 +29,4 @@ To help people learn HTML and CSS by example.
 - get user login fixed
 - add UX flow for when users submit new proposals. No response after submit click right now
 - allow users to add proposals for collections that already have one exhibit
+- screenshots to the wiki
