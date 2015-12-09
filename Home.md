@@ -17,8 +17,6 @@ To help people learn HTML and CSS by example.
 - log in
 
 
-![adsfsadf](https://github.com/byu-osl/cityvoice/blob/master/notes/screenshot.png?raw=true)
-
 
 ## Database Schema
 ### Collection
