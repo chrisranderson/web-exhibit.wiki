@@ -23,3 +23,8 @@ To help people learn HTML and CSS by example.
 ### User
 
 ## Future work
+- hook up favorites to the back end
+- fix navbar contrast
+- get user login fixed
+- add UX flow for when users submit new proposals. No response after submit click right now
+- allow users to add proposals for collections that already have one exhibit
