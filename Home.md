@@ -14,8 +14,9 @@ To help people learn HTML and CSS by example.
 - exhibits
   - codemirror editor
   - favorite star (doesn't save anything yet)
-- log in
-
+- Register & Login
+![register](https://cloud.githubusercontent.com/assets/4764559/11724610/4e7f6668-9f32-11e5-86fa-1d6cb36ef42a.png)
+Users who wish to mark certain exhibits as their favorites may register for an account or login if they already have an account on the login and registration page.
 
 
 ## Database Schema
