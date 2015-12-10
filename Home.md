@@ -23,28 +23,30 @@ To help people learn HTML and CSS by example.
 ```javascript
 {
     _id: "5661efa77648c1a3115bce54",
+    title: "background",
+    summary: "a shorthand for setting the individual background values in a single place in the style sheet.",
     category: "css",
     exhibits: [{
-        _id: "5668d7a24c3d3f94101e3492"
-        code: "<p>background image </p>"
+        _id: "5668d7a24c3d3f94101e3492",
+        title: "Green Background",
+        code: "<div style='background: green;'></div>"
     }],
-    summary: "No summary yet.",
-    title: "background-image"
 }
 ```
 ### Exhibit
 ```javascript
 {
-    _id: "5668d7a24c3d3f94101e3492"
-    code: "<p>background image </p>"
+    _id: "5668d7a24c3d3f94101e3492",
+    title: "Centered Text",
+    code: "<div style='text-align:center;'>Centered Text</div>"
 }
 ```
 ### User
 ```javascript
 {
     "_id": "5669b57f537c1dd01ad06a7e",
-    "username": "mark",
-    "name": "Mark",
+    "username": "johnsmith",
+    "name": "John Smith",
     "password_hash": "$2a$10$rDY/n5/ftpgQiyaHE0HrOufHSG02L0PxkrKMcLHfrGCzgRNvG/4iy"
 }
 ```
