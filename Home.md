@@ -20,8 +20,34 @@ To help people learn HTML and CSS by example.
 
 ## Database Schema
 ### Collection
+```javascript
+{
+    _id: "5661efa77648c1a3115bce54",
+    category: "css",
+    exhibits: [{
+        _id: "5668d7a24c3d3f94101e3492"
+        code: "<p>background image </p>"
+    }],
+    summary: "No summary yet.",
+    title: "background-image"
+}
+```
 ### Exhibit
+```javascript
+{
+    _id: "5668d7a24c3d3f94101e3492"
+    code: "<p>background image </p>"
+}
+```
 ### User
+```javascript
+{
+    "_id": "5669b57f537c1dd01ad06a7e",
+    "username": "mark",
+    "name": "Mark",
+    "password_hash": "$2a$10$rDY/n5/ftpgQiyaHE0HrOufHSG02L0PxkrKMcLHfrGCzgRNvG/4iy"
+}
+```
 
 ## Future work
 - hook up favorites to the back end
