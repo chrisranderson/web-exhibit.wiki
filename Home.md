@@ -6,8 +6,10 @@
 To help people learn HTML and CSS by example.
 
 ### Functionality
-- fuzzy search on the homepage
-  - keyboard navigation (arrow keys, enter)
+- Fuzzy Search for HTML Tags and CSS Properties
+![fuzzysearch](https://cloud.githubusercontent.com/assets/4764559/11724602/44f0779a-9f32-11e5-9b23-3ffd817c6e21.png)
+From the homepage users can immediately search for HTML tags or CSS properties. The search menu implements fuzzy search and is completely navigable using arrow keys and the enter key.  A smaller search menu implements the same functionality on the navigation of every page.
+
 - exhibit page
   - add an exhibit
   - view exhibits
