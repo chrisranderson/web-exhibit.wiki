@@ -22,6 +22,10 @@ On an exhibit page users can interact with a live code editor that provides a re
 ![register](https://cloud.githubusercontent.com/assets/4764559/11724610/4e7f6668-9f32-11e5-86fa-1d6cb36ef42a.png)
 Users who wish to mark certain exhibits as their favorites may register for an account or login if they already have an account on the login and registration page.
 
+- Favorites Page
+![favs](https://cloud.githubusercontent.com/assets/4764559/11735539/77b1e202-9f7f-11e5-8c17-b0aa3e18808a.png)
+Users can see the list of all their favorite exhibits on the favorites page.
+
 
 ## Database Schema
 ### Collection
