@@ -71,9 +71,6 @@ username - a string representing the username<br>
 name - a string representing the user's preferred name<br>
 password_hash - a string representation of a hashed and salted password
 ## Future work
-- hook up favorites to the back end
-- fix navbar contrast
-- get user login fixed
-- add UX flow for when users submit new proposals. No response after submit click right now
-- allow users to add proposals for collections that already have one exhibit
-- screenshots to the wiki
+- Increase favorites functionality
+- Add UX flow for when users submit new proposals. No response after submit click right now.
+- Allow users to add proposals for collections that already have one exhibit.
