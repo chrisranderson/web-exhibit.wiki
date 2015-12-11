@@ -71,6 +71,10 @@ username - a string representing the username<br>
 name - a string representing the user's preferred name<br>
 password_hash - a string representation of a hashed and salted password
 ## Future work
-- Increase favorites functionality
-- Add UX flow for when users submit new proposals. No response after submit click right now.
+- Increase favorites functionality. Get the stars to show up right initially.
+- Add UX flow for when users submit new proposals. Button only changes text at this point.
 - Allow users to add proposals for collections that already have one exhibit.
+- Allow users to submit edits to exhibits.
+- Some sort of voting system to filter out bad exhibits.
+- Pre-set collection needs. E.g. an item for every option of a CSS attribute.
+- A list of needed exhibits.
