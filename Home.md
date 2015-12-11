@@ -10,12 +10,14 @@ To help people learn HTML and CSS by example.
 ![fuzzysearch](https://cloud.githubusercontent.com/assets/4764559/11724602/44f0779a-9f32-11e5-9b23-3ffd817c6e21.png)
 From the homepage users can immediately search for HTML tags or CSS properties. The search menu implements fuzzy search and is completely navigable using arrow keys and the enter key.  A smaller search menu implements the same functionality on the navigation of every page.
 
-- exhibit page
-  - add an exhibit
-  - view exhibits
-- exhibits
-  - codemirror editor
-  - favorite star (doesn't save anything yet)
+- Collection Page
+![noexhibits](https://cloud.githubusercontent.com/assets/4764559/11734677/c3de33d2-9f76-11e5-91b9-c57cae5c3492.png)
+On the Collection Page users can view all the exhibits for a given collection or choose to submit their own exhibit.
+
+- Exhibit Page
+![favorite](https://cloud.githubusercontent.com/assets/4764559/11734730/1b4a394a-9f77-11e5-8aa9-d8554f80182b.png)
+On an exhibit page users can interact with a live code editor that provides a real-time preview of the code. They can also click on the star icon to save an exhibit as a favorite.
+
 - Register & Login
 ![register](https://cloud.githubusercontent.com/assets/4764559/11724610/4e7f6668-9f32-11e5-86fa-1d6cb36ef42a.png)
 Users who wish to mark certain exhibits as their favorites may register for an account or login if they already have an account on the login and registration page.
